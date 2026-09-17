@@ -92,6 +92,41 @@ button { font: inherit; }
 .desktop-nav a { color: #c7c8ca; transition: color .2s; }
 .desktop-nav a:hover { color: var(--cyan); }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.language-toggle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: "DM Mono", monospace;
+  font-size: .72rem;
+  letter-spacing: .08em;
+  color: var(--muted);
+}
+
+.lang-btn {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  letter-spacing: inherit;
+  transition: color .2s;
+}
+
+.lang-btn:hover,
+.lang-btn.active {
+  color: var(--cyan);
+}
+
+
 .section-pad { padding-left: var(--pad); padding-right: var(--pad); }
 .hero {
   min-height: 100svh;
@@ -347,6 +382,8 @@ footer .brand { color:var(--text); }
 @media (max-width: 1000px) {
   .site-header { grid-template-columns:1fr auto; }
   .desktop-nav { display:none; }
+  .header-actions { gap:0; }
+  .language-toggle { margin-left:auto; }
   .hero { grid-template-columns:1fr; padding-top:150px; }
   .hero-copy { max-width:780px; }
   .hero-visual { justify-self:stretch; width:min(85vw,620px); margin-left:auto; }

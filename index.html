@@ -18,25 +18,33 @@
 
 <header class="site-header">
     <a class="brand" href="#top" aria-label="Emma Hare home">EH<span class="dot">.</span></a>
-    <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#services">Skills</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <div class="header-actions">
+        <nav class="desktop-nav" aria-label="Primary navigation">
+            <a href="#work" data-i18n="nav.work">Work</a>
+            <a href="#about" data-i18n="nav.about">About</a>
+            <a href="#experience" data-i18n="nav.experience">Experience</a>
+            <a href="#services" data-i18n="nav.skills">Skills</a>
+            <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="language-toggle" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+            <span>/</span>
+            <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+    </div>
 </header>
 
 <main id="top">
     <section class="hero section-pad">
         <div class="hero-copy reveal">
-            <p class="eyebrow">GRAPHIC DESIGN · CONTENT CREATION · VISUAL DIRECTION</p>
-            <h1>Hi, I’m Emma Hare.</h1>
-            <p class="hero-intro">A Vienna-based graphic designer and content creator focused on branding, social
-                content, campaigns and visual storytelling — with a mix of creative and technical experience.</p>
+            <p class="eyebrow" data-i18n="hero.eyebrow">GRAPHIC DESIGN · CONTENT CREATION · VISUAL DIRECTION</p>
+            <h1 data-i18n="hero.title">Hi, I’m Emma Hare.</h1>
+            <p class="hero-intro" data-i18n="hero.intro">A Vienna-based graphic designer and content creator focused on branding, social content, campaigns and visual storytelling — with a mix of creative and technical experience.</p>
             <div class="hero-actions">
-                <a class="button primary" href="#work">View selected work <span>↓</span></a>
-                <a class="text-link" href="#about">About me ↓</a>
+                <a class="button primary" href="#work"><span data-i18n="hero.work">View selected work</span> <span>↓</span></a>
+                <a class="text-link" href="#about"><span data-i18n="hero.about">About me</span> ↓</a>
+                <a class="text-link cv-link" href="assets/cvs/emma-english.pdf" data-cv-en="assets/cvs/emma-english.pdf" data-cv-de="assets/cvs/emma-deutsch.pdf" download><span data-i18n="hero.cv">CV</span> ↓</a>
             </div>
         </div>
 
@@ -63,28 +71,27 @@
 
     <section id="work" class="work section-pad">
         <div class="section-heading reveal">
-            <h2>Selected Work</h2>
-            <p>A selection of branding, visual identity, social content and image-led work showing how I approach
-                concept, design and execution.</p>
+            <h2 data-i18n="work.title">Selected Work</h2>
+            <p data-i18n="work.intro">A selection of branding, visual identity, social content and image-led work showing how I approach concept, design and execution.</p>
         </div>
 
         <div class="filters reveal" role="group" aria-label="Filter projects">
-            <button class="filter active" data-filter="all">All</button>
-            <button class="filter" data-filter="design">Design</button>
-            <button class="filter" data-filter="branding">Branding</button>
-            <button class="filter" data-filter="content">Content</button>
-            <button class="filter" data-filter="photo">Photo / Video</button>
+            <button class="filter active" data-filter="all" data-i18n="filter.all">All</button>
+            <button class="filter" data-filter="design" data-i18n="filter.design">Design</button>
+            <button class="filter" data-filter="branding" data-i18n="filter.branding">Branding</button>
+            <button class="filter" data-filter="content" data-i18n="filter.content">Content</button>
+            <button class="filter" data-filter="photo" data-i18n="filter.photo">Photo / Video</button>
         </div>
 
         <div class="project-grid">
             <article class="project project-large reveal" data-category="branding design">
                 <div class="project-media">
                     <img src="assets/images/nolvirasummary.png" alt="Identity concept design" loading="lazy">
-                    <span class="corner-tag">BRANDING</span>
+                    <span class="corner-tag" data-i18n="tag.branding">BRANDING</span>
                 </div>
                 <div class="project-meta">
                     <h3>Nolivra</h3>
-                    <p>Brand identity · Visual concept · 2026</p>
+                    <p data-i18n="project.nolivra">Brand identity · Visual concept · 2026</p>
                 </div>
             </article>
             <article class="project reveal" data-category="photo" data-delay="110">
@@ -92,31 +99,31 @@
                     <video autoplay muted loop playsinline controls>
                         <source src="assets/videos/eisenstadt.mp4" type="video/mp4">
                     </video>
-                    <span class="corner-tag">VIDEO</span>
+                    <span class="corner-tag" data-i18n="tag.video">VIDEO</span>
                 </div>
                 <div class="project-meta">
                     <h3>A quiet pretty</h3>
-                    <p>Video Content · Editing · 2026</p>
+                    <p data-i18n="project.video">Video Content · Editing · 2026</p>
                 </div>
             </article>
             <article class="project reveal" data-category="design" data-delay="60">
             <div class="project-media">
                 <img src="assets/images/SPEED.JPG" alt="Car poster design" loading="lazy"/>
-                <span class="corner-tag">DESIGN</span>
+                <span class="corner-tag" data-i18n="tag.design">DESIGN</span>
             </div>
             <div class="project-meta">
                 <h3>Speed</h3>
-                <p>Poster design · Visual Concept · 2026</p>
+                <p data-i18n="project.poster">Poster design · Visual Concept · 2026</p>
             </div>
         </article>
             <article class="project reveal" data-category="content" data-delay="80">
                 <div class="project-media">
                     <img src="assets/images/waschpostz.png" alt="Carwash Poster Design" loading="lazy"/>
-                    <span class="corner-tag">CONTENT</span>
+                    <span class="corner-tag" data-i18n="tag.content">CONTENT</span>
                 </div>
                 <div class="project-meta">
                     <h3>Carwash post</h3>
-                    <p>Social media post · Design · 2026</p>
+                    <p data-i18n="project.socialpost">Social media post · Design · 2026</p>
                 </div>
             </article>
 
@@ -124,11 +131,11 @@
             <article class="project reveal" data-category="design" data-delay="80">
                 <div class="project-art">
                     <img src="assets/images/swan.png" alt="Editorial swan poster design" loading="lazy"/>
-                    <span class="corner-tag">DESIGN</span>
+                    <span class="corner-tag" data-i18n="tag.design">DESIGN</span>
                 </div>
                 <div class="project-meta">
                     <h3>Elegance</h3>
-                    <p>Poster Design · Visual Concept · 2026</p>
+                    <p data-i18n="project.poster">Poster Design · Visual Concept · 2026</p>
                 </div>
             </article>
             <article class="project reveal" data-category="photo" data-delay="110">
@@ -136,21 +143,21 @@
                     <video autoplay muted loop playsinline controls>
                         <source src="assets/videos/story.mp4" type="video/mp4">
                     </video>
-                    <span class="corner-tag">VIDEO</span>
+                    <span class="corner-tag" data-i18n="tag.video">VIDEO</span>
                 </div>
                 <div class="project-meta">
                     <h3>Sponsor Reel</h3>
-                    <p>Video Content · Editing · 2026</p>
+                    <p data-i18n="project.video">Video Content · Editing · 2026</p>
                 </div>
             </article>
             <article class="project reveal" data-category="design branding" data-delay="80">
                 <div class="project-art">
                     <img src="assets/images/highlights.png" alt="Instagram Highlights Design Set" loading="lazy"/>
-                    <span class="corner-tag">BRANDING</span>
+                    <span class="corner-tag" data-i18n="tag.branding">BRANDING</span>
                 </div>
                 <div class="project-meta">
                     <h3>Highlights</h3>
-                    <p>Social Media Design · Visual Concept · 2026</p>
+                    <p data-i18n="project.socialdesign">Social Media Design · Visual Concept · 2026</p>
                 </div>
             </article>
 
@@ -158,43 +165,43 @@
             <article class="project reveal" data-category="design" data-delay="80">
                 <div class="project-art">
                     <img src="assets/images/catvogue.png" alt="Cat Vogue poster design" loading="lazy"/>
-                    <span class="corner-tag">DESIGN</span>
+                    <span class="corner-tag" data-i18n="tag.design">DESIGN</span>
                 </div>
                 <div class="project-meta">
                     <h3>Cat Vogue</h3>
-                    <p>Poster Design · Visual Concept · 2026</p>
+                    <p data-i18n="project.poster">Poster Design · Visual Concept · 2026</p>
                 </div>
             </article>
 
             <article class="project reveal" data-category="design" data-delay="80">
                 <div class="project-art">
                     <img src="assets/images/redsun.png" alt="Album Cover design" loading="lazy"/>
-                    <span class="corner-tag">DESIGN</span>
+                    <span class="corner-tag" data-i18n="tag.design">DESIGN</span>
                 </div>
                 <div class="project-meta">
                     <h3>Red Sun</h3>
-                    <p>Album Cover Design · Visual Concept · 2026</p>
+                    <p data-i18n="project.album">Album Cover Design · Visual Concept · 2026</p>
                 </div>
             </article>
 
             <article class="project reveal" data-category="design" data-delay="80">
                 <div class="project-art">
                     <img src="assets/images/EH.jpg" alt="E.H. Logo design" loading="lazy"/>
-                    <span class="corner-tag">DESIGN</span>
+                    <span class="corner-tag" data-i18n="tag.design">DESIGN</span>
                 </div>
                 <div class="project-meta">
                     <h3>E.H. Logo</h3>
-                    <p>Logo Design · Visual Concept · 2026</p>
+                    <p data-i18n="project.logo">Logo Design · Visual Concept · 2026</p>
                 </div>
             </article>
             <article class="project reveal" data-category="content" data-delay="80">
                 <div class="project-media">
                     <img src="assets/images/leopard.png" alt="Leopard Poster Design" loading="lazy"/>
-                    <span class="corner-tag">CONTENT</span>
+                    <span class="corner-tag" data-i18n="tag.content">CONTENT</span>
                 </div>
                 <div class="project-meta">
                     <h3>Whatever</h3>
-                    <p>Poster Design · Visual Concept · 2026</p>
+                    <p data-i18n="project.poster">Poster Design · Visual Concept · 2026</p>
                 </div>
             </article>
         </div>
@@ -204,116 +211,100 @@
             <img src="assets/images/portrait-lake.jpeg" alt="Portrait by a lake" loading="lazy"/>
         </div>
         <div class="about-copy reveal" data-delay="100">
-            <h2>About Me</h2>
-            <p class="lead">I’m Emma, a multidisciplinary graphic designer and content creator working across branding,
-                social media, image making, video content and visual storytelling.</p>
-            <p>I like identities that have character, content that feels intentional, and visuals that are polished
-                without looking sterile. Alongside design, I bring experience with customers, in marketing and a technical background in
-                software development, which proves useful when combining creative work with digital products, web and content systems. </p>
+            <h2 data-i18n="about.title">About Me</h2>
+            <p class="lead" data-i18n="about.lead">I’m Emma, a multidisciplinary graphic designer and content creator working across branding, social media, image making, video content and visual storytelling.</p>
+            <p data-i18n="about.body">I like identities that have character, content that feels intentional, and visuals that are polished without looking sterile. Alongside design, I bring experience with customers, in marketing and a technical background in software development, which proves useful when combining creative work with digital products, web and content systems.</p>
             <div class="about-facts">
-                <div><span>BASED IN</span><strong>Vienna, Austria</strong></div>
-                <div><span>LANGUAGES</span><strong>English · German · Slovak · Czech</strong></div>
-                <div><span>TOOLS</span><strong>Photoshop · Illustrator · InDesign · Premiere Pro · After Effects · Lightroom · Canva · Affinity · CapCut · Krita </strong></div>
+                <div><span data-i18n="about.basedLabel">BASED IN</span><strong data-i18n="about.basedValue">Vienna, Austria</strong></div>
+                <div><span data-i18n="about.languagesLabel">LANGUAGES</span><strong data-i18n="about.languagesValue">English · German · Slovak · Czech</strong></div>
+                <div><span data-i18n="about.toolsLabel">TOOLS</span><strong>Photoshop · Illustrator · InDesign · Premiere Pro · After Effects · Lightroom · Canva · Affinity · CapCut · Krita</strong></div>
             </div>
         </div>
     </section>
 
     <section id="experience" class="experience section-pad">
         <div class="section-heading reveal">
-            <h2>Work Experience</h2>
-            <p>Creative experience across graphic design, social content, music and marketing, supported by
-                professional experience in communication and structured client-facing work.</p>
+            <h2 data-i18n="experience.title">Work Experience</h2>
+            <p data-i18n="experience.intro">Creative experience across graphic design, social content, music and marketing, supported by professional experience in communication and structured client-facing work.</p>
         </div>
 
         <div class="experience-list">
             <article class="experience-item reveal">
-                <div class="experience-date">CURRENT</div>
+                <div class="experience-date" data-i18n="experience.current">CURRENT</div>
                 <div class="experience-role">
-                    <h3>Freelance Graphic Designer</h3>
-                    <p class="experience-company">Independent · Vienna, Austria</p>
+                    <h3 data-i18n="experience.freelanceTitle">Freelance Graphic Designer</h3>
+                    <p class="experience-company" data-i18n="experience.freelanceCompany">Independent · Vienna, Austria</p>
                 </div>
-                <p class="experience-copy">Create visual identities, logos, social media assets, posters and
-                    music-related artwork for independent clients. Manage projects from concept and visual direction
-                    through revisions, final artwork and delivery.</p>
+                <p class="experience-copy" data-i18n="experience.freelanceCopy">Create visual identities, logos, social media assets, posters and music-related artwork for independent clients. Manage projects from concept and visual direction through revisions, final artwork and delivery.</p>
             </article>
 
             <article class="experience-item reveal" data-delay="60">
-                <div class="experience-date">CURRENT</div>
+                <div class="experience-date" data-i18n="experience.current">CURRENT</div>
                 <div class="experience-role">
-                    <h3>Content Creation & Social Media Design</h3>
-                    <p class="experience-company">Washpark Deutsch-Wagram · Vienna, Austria</p>
+                    <h3 data-i18n="experience.contentTitle">Content Creation & Social Media Design</h3>
+                    <p class="experience-company" data-i18n="experience.contentCompany">Washpark Deutsch-Wagram · Vienna, Austria</p>
                 </div>
-                <p class="experience-copy">Plan and create social media content for a car wash company, including event
-                    and sponsor posts, short-form video, photo editing and branded visuals. Focus on keeping the account
-                    visually consistent while making content feel current and engaging.</p>
+                <p class="experience-copy" data-i18n="experience.contentCopy">Plan and create social media content for a car wash company, including event and sponsor posts, short-form video, photo editing and branded visuals. Focus on keeping the account visually consistent while making content feel current and engaging.</p>
             </article>
 
             <article class="experience-item reveal" data-delay="180">
-                <div class="experience-date">JAN 2022 — MAR 2024</div>
+                <div class="experience-date" data-i18n="experience.marketingDate">JAN 2022 — MAR 2024</div>
                 <div class="experience-role">
-                    <h3>Marketing Promotion Executive</h3>
-                    <p class="experience-company">CPM · Wales, UK</p>
+                    <h3 data-i18n="experience.marketingTitle">Marketing Promotion Executive</h3>
+                    <p class="experience-company" data-i18n="experience.marketingCompany">CPM · Wales, UK</p>
                 </div>
-                <p class="experience-copy">Worked in promotional marketing and customer-facing campaigns, building
-                    practical experience in brand communication, audience engagement and representing brands
-                    consistently in real-world settings.</p>
+                <p class="experience-copy" data-i18n="experience.marketingCopy">Worked in promotional marketing and customer-facing campaigns, building practical experience in brand communication, audience engagement and representing brands consistently in real-world settings.</p>
             </article>
 
             <article class="experience-item reveal" data-delay="240">
-                <div class="experience-date">SEP 2024 — SEP 2025</div>
+                <div class="experience-date" data-i18n="experience.adminDate">SEP 2024 — SEP 2025</div>
                 <div class="experience-role">
-                    <h3>Customer Administration Executive</h3>
-                    <p class="experience-company">spusu · Vienna, Austria</p>
+                    <h3 data-i18n="experience.adminTitle">Customer Administration Executive</h3>
+                    <p class="experience-company" data-i18n="experience.adminCompany">spusu · Vienna, Austria</p>
                 </div>
-                <p class="experience-copy">Handled account-related processes, customer communication and structured
-                    day-to-day administration in a fast-paced environment — strengthening organisation, accuracy and
-                    professional communication.</p>
+                <p class="experience-copy" data-i18n="experience.adminCopy">Handled account-related processes, customer communication and structured day-to-day administration in a fast-paced environment — strengthening organisation, accuracy and professional communication.</p>
             </article>
         </div>
     </section>
 
     <section id="services" class="services section-pad">
         <div class="section-heading reveal">
-            <h2>Skills & Focus</h2>
+            <h2 data-i18n="skills.title">Skills & Focus</h2>
         </div>
         <div class="service-list">
             <article class="service reveal">
                 <span>01</span>
-                <h3>Branding & Identity</h3>
-                <p>Logos, identity systems, art direction, typography, color and brand assets.</p>
+                <h3 data-i18n="skills.brandingTitle">Branding & Identity</h3>
+                <p data-i18n="skills.brandingCopy">Logos, identity systems, art direction, typography, color and brand assets.</p>
             </article>
             <article class="service reveal" data-delay="70">
                 <span>02</span>
-                <h3>Social Content</h3>
-                <p>Campaign visuals, social posts, reels, stories and content systems that stay cohesive.</p>
+                <h3 data-i18n="skills.socialTitle">Social Content</h3>
+                <p data-i18n="skills.socialCopy">Campaign visuals, social posts, reels, stories and content systems that stay cohesive.</p>
             </article>
             <article class="service reveal" data-delay="140">
                 <span>03</span>
-                <h3>Photo & Video</h3>
-                <p>Concept development, shooting, editing, color, short-form video and image-led storytelling.</p>
+                <h3 data-i18n="skills.photoTitle">Photo & Video</h3>
+                <p data-i18n="skills.photoCopy">Concept development, shooting, editing, color, short-form video and image-led storytelling.</p>
             </article>
             <article class="service reveal" data-delay="210">
                 <span>04</span>
-                <h3>Campaign Design</h3>
-                <p>Posters, launch visuals, digital assets and creative concepts built around a strong visual
-                    direction.</p>
+                <h3 data-i18n="skills.campaignTitle">Campaign Design</h3>
+                <p data-i18n="skills.campaignCopy">Posters, launch visuals, digital assets and creative concepts built around a strong visual direction.</p>
             </article>
         </div>
     </section>
 
     <section class="statement section-pad reveal">
-        <p class="statement-title">MY APPROACH</p>
-        <p class="statement-text">Make it <span>stick.</span> Make it <span>unique.</span><br/>Make people <em>feel
-            something.</em></p>
+        <p class="statement-title" data-i18n="approach.title">MY APPROACH</p>
+        <p class="statement-text" data-i18n-html="approach.text">Make it <span>stick.</span> Make it <span>unique.</span><br/>Make people <em>feel something.</em></p>
     </section>
 
     <section id="contact" class="contact section-pad">
         <div class="contact-card reveal">
             <div>
-                <h2>Contact</h2>
-                <p>I’m interested in graphic design, content creation and creative roles where I can contribute across
-                    branding, social media and visual storytelling. For opportunities, collaborations or questions, feel
-                    free to get in touch.</p>
+                <h2 data-i18n="contact.title">Contact</h2>
+                <p data-i18n="contact.body">I’m interested in graphic design, content creation and creative roles where I can contribute across branding, social media and visual storytelling. For opportunities, collaborations or questions, feel free to get in touch.</p>
             </div>
             <a class="contact-email" href="mailto:emmasophiehare@aol.com">emmasophiehare@aol.com <span>↗</span></a>
         </div>
@@ -326,8 +317,8 @@
 
 <footer>
     <a class="brand" href="#top">EH<span class="dot">.</span></a>
-    <p>© <span id="year"></span> Emma Hare. All rights reserved.</p>
-    <a href="#top">Back to top ↑</a>
+    <p>© <span id="year"></span> Emma Hare. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    <a href="#top"><span data-i18n="footer.top">Back to top</span> ↑</a>
 </footer>
 
 <script src="script.js"></script>
